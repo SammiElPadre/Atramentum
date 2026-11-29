@@ -1,33 +1,33 @@
 {
-  "version": "0.2.2",
-  "datum": "2026-11-27",
-  "hinweise": "Neu: Darstellung › Schreibfläche einrichten – Schriftart, Schriftgröße, Zeilenabstand, Blattbreite (bis zur ganzen Breite) und Blattfarbe für das Schreiben. Statistik zeigt Normseiten. Behoben: Lange Menüs ragten auf dem iPad über den Bildschirm (jetzt scrollbar); im Beagle-Mode füllt das Textfeld die ganze Fläche, Kritzeln mit dem Apple Pencil geht überall; Fokus- und Beagle-Knöpfe beschriftet; Versionsnummer unter Hilfe › Über Atramentum und auf dem Startbildschirm. Dank an alle, die Rückmeldungen geschickt haben.",
+  "version": "0.2.3",
+  "datum": "2026-11-29",
+  "hinweise": "Behoben: Im dunklen Erscheinungsbild mit der Blattfarbe Weiß oder Sepia waren die Felder von Figuren- und Ortsbögen schwer lesbar (dunkle Schrift auf dunklem Grund). Jetzt ist das ganze Blatt hell und alles gut lesbar. Dank an Andrea für die Meldung. Dazu alles aus 0.2.2.",
   "dateien": {
     "mac": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.2/Atramentum-0.2.2.dmg",
-      "sha256": "d959671aa669b0bdbe58978b248fa62e2231ea5549beed143e496eca48d9f2e5",
-      "groesse": 19956381
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.3/Atramentum-0.2.3.dmg",
+      "sha256": "c81028da9887d57e9e5999bdb437b04c86b763fac3c25f62c4119ae51904046b",
+      "groesse": 19943011
     },
     "windows": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.2/Atramentum_0.2.2_x64-setup.exe",
-      "sha256": "46af98ede5c98e46334bc61991525380ca5911183fc0899dbe98f22d0b740058",
-      "groesse": 5409825
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.3/Atramentum_0.2.3_x64-setup.exe",
+      "sha256": "3fdeab74b71d0b891d7370a2a982fc2596486964ae35019b92205a704530f186",
+      "groesse": 5409276
     },
     "linux-deb": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.2/Atramentum_0.2.2_amd64.deb",
-      "sha256": "5f37b00fa5872546de795ae765a5fc528c36ab72148aacf08f344df610bab697",
-      "groesse": 7780672
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.3/Atramentum_0.2.3_amd64.deb",
+      "sha256": "d28adaf18d80e31fc1608f55ba6aecb00639066db647c0bccf1f8f7b6dc587d9",
+      "groesse": 7784306
     },
     "linux-appimage": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.2/Atramentum_0.2.2_amd64.AppImage",
-      "sha256": "a3d7a6afca675b403d182a46e4cf2750bdc904d25f1891dbeae887c09a532cc4",
-      "groesse": 85707256
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.3/Atramentum_0.2.3_amd64.AppImage",
+      "sha256": "1609637ff2dabbcdac0ab7a3163c76a20263877e656bf64be5b0e5a0aa2f785f",
+      "groesse": 85703160
     },
     "android": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.2/Atramentum_0.2.2_android.apk",
-      "sha256": "aaa64bdd9f76c9d3d5bd36b36b12fd8e1c296901253e8588fada212f1681a8bc",
-      "groesse": 84685379
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.3/Atramentum_0.2.3_android.apk",
+      "sha256": "cc0daa35e90b1a8c949bbbc5fe4579af83c1c85bee7615aaba5c29f3d962a025",
+      "groesse": 84714815
     }
   },
-  "downloads_frueher": 388
+  "downloads_frueher": 403
 }
