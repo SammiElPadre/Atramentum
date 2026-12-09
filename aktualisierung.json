@@ -1,33 +1,33 @@
 {
-  "version": "0.2.3",
-  "datum": "2026-11-29",
-  "hinweise": "Behoben: Im dunklen Erscheinungsbild mit der Blattfarbe Weiß oder Sepia waren die Felder von Figuren- und Ortsbögen schwer lesbar (dunkle Schrift auf dunklem Grund). Jetzt ist das ganze Blatt hell und alles gut lesbar. Dank an Andrea für die Meldung. Dazu alles aus 0.2.2.",
+  "version": "0.2.4",
+  "datum": "2026-12-09",
+  "hinweise": "Behoben: In der Fassung aus dem Mac App Store ließ sich kein neues Projekt anlegen („Operation not permitted“); auch Sicherungen und Exporte an selbst gewählte Orte waren betroffen. Dank an volantis3 für die Meldung (#13). Neu: Figuren in Gruppen ordnen (etwa nach Organisation oder Familie), Papierkorb direkt unter der Figuren-, Orts- und Notizliste, Atramentum öffnet die zuletzt bearbeitete Szene an der Stelle, an der du aufgehört hast. Scrivener-Projekte lassen sich jetzt auch auf iPhone, iPad und Android importieren, überall auch als ZIP oder Scrivener-Sicherung; Unterordner im Figurenordner werden zu Gruppen.",
   "dateien": {
     "mac": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.3/Atramentum-0.2.3.dmg",
-      "sha256": "c81028da9887d57e9e5999bdb437b04c86b763fac3c25f62c4119ae51904046b",
-      "groesse": 19943011
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.4/Atramentum-0.2.4.dmg",
+      "sha256": "15307c63dcb0c806f01acaf6d7d51ccda93349e1345229d6c2afb8e82a1fe659",
+      "groesse": 19920660
     },
     "windows": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.3/Atramentum_0.2.3_x64-setup.exe",
-      "sha256": "3fdeab74b71d0b891d7370a2a982fc2596486964ae35019b92205a704530f186",
-      "groesse": 5409276
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.4/Atramentum_0.2.4_x64-setup.exe",
+      "sha256": "2805068807c65af71d26591cceb6b9540c706ab5cf196df0aab13544bd3f6e11",
+      "groesse": 5425698
     },
     "linux-deb": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.3/Atramentum_0.2.3_amd64.deb",
-      "sha256": "d28adaf18d80e31fc1608f55ba6aecb00639066db647c0bccf1f8f7b6dc587d9",
-      "groesse": 7784306
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.4/Atramentum_0.2.4_amd64.deb",
+      "sha256": "a82127f3e59c476ba2e05dfdd875b72431465cd06083b689b8ce71b41c5c265c",
+      "groesse": 7795882
     },
     "linux-appimage": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.3/Atramentum_0.2.3_amd64.AppImage",
-      "sha256": "1609637ff2dabbcdac0ab7a3163c76a20263877e656bf64be5b0e5a0aa2f785f",
-      "groesse": 85703160
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.4/Atramentum_0.2.4_amd64.AppImage",
+      "sha256": "c3730be19096996bff1b214a7cfd25a102d3ef6b768b5d80d5eb67380d3e4a98",
+      "groesse": 85719544
     },
     "android": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.3/Atramentum_0.2.3_android.apk",
-      "sha256": "cc0daa35e90b1a8c949bbbc5fe4579af83c1c85bee7615aaba5c29f3d962a025",
-      "groesse": 84714815
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.4/Atramentum_0.2.4_android.apk",
+      "sha256": "9b5c02366afe6fa2e3a1a9b8ba79e57e09057329a066233e1914efc92f7c02ba",
+      "groesse": 84811039
     }
   },
-  "downloads_frueher": 403
+  "downloads_frueher": 428
 }

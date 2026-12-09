@@ -12,6 +12,8 @@ Atramentum ist ein kostenloses Schreibprogramm für Romane und andere lange Text
 
 Gespeichert wird automatisch, einen Speichern-Befehl brauchen Sie nicht. Unten links zeigt die Statusleiste „Auf diesem Gerät gespeichert“ mit Uhrzeit. Eine Warnung erscheint dort nur, wenn etwas nicht gespeichert werden konnte, etwa weil die Festplatte voll ist. Der Text bleibt in diesem Fall im Fenster stehen, bis das Speichern wieder klappt.
 
+**Weiter, wo Sie aufgehört haben:** Beim Öffnen eines Projekts kehrt Atramentum zur zuletzt bearbeiteten Szene zurück, und zwar an die Stelle, an der der Cursor zuletzt stand. Auch beim Wechsel zwischen Szenen geht es in jeder Szene an der letzten Stelle weiter. Gemerkt wird das auf jedem Gerät für sich.
+
 ## Projekt umbenennen
 
 **Ablage › Projekt umbenennen …** (oder ein Doppelklick auf den Projektnamen oben links) gibt dem Projekt einen neuen Namen. Er erscheint in der Kopfzeile, in der Liste der zuletzt geöffneten Projekte und als Vorschlag beim Exportieren. Mit eingerichtetem Abgleich heißt das Projekt danach auch auf Ihren anderen Geräten so. Auf iPhone, iPad und Android wird zusätzlich der Projektordner umbenannt. Auf dem Computer bleibt die Projektdatei unter ihrem Namen liegen. Wenn Sie auch sie umbenennen möchten, tun Sie das im Finder bzw. Explorer, während Atramentum geschlossen ist.
@@ -51,6 +53,10 @@ Figuren und Orte haben einen Bogen wie ein Charakterbogen:
 
 - **Oben:** die wichtigsten Angaben, bei Figuren etwa Rolle, Alter und Aussehen, bei Orten Art, Lage und Eindruck.
 - **Darunter:** freie Notizen.
+
+**Figuren gruppieren:** Tragen Sie im Bogen einer Figur unter **Gruppen** ein, wozu sie gehört, etwa „Rebellen“ oder „Familie Voss“. Mehrere Gruppen trennen Sie mit Komma; vorhandene Gruppen werden beim Tippen vorgeschlagen. Die Figurenliste ordnet die Figuren dann nach Gruppen (eine Figur kann in mehreren stehen), Figuren ohne Gruppe stehen am Ende. Ein Klick auf den Gruppennamen klappt die Gruppe zu oder auf. Wechselt eine Figur im Lauf der Geschichte die Seite, halten Sie das mit einem Stand ab einem Kapitel fest (siehe unten).
+
+**Gelöschte Figuren:** **In den Papierkorb** im Bogen legt eine Figur (bzw. einen Ort oder eine Notiz) in den Papierkorb. **Papierkorb** unter der Liste zeigt die gelöschten Einträge dieser Art; dort holen Sie sie mit **Wiederherstellen** zurück. Verknüpfungen mit Szenen und Beziehungen im Figurennetz kommen mit zurück.
 
 **Mit Szenen verknüpfen:** Rechts in der Randleiste **Am Rand** steht unter **Figuren und Orte in dieser Szene**, wer in der geöffneten Szene vorkommt. Kommt der Name einer angelegten Figur oder eines Ortes im Text vor, schlägt Atramentum sie unter **Im Text erwähnt** vor; ein Klick verknüpft sie. Andere Einträge (auch Notizen) wählen Sie in **Figur, Ort oder Notiz verknüpfen …**. Ein Klick auf einen verknüpften Eintrag zeigt seine Kurzbeschreibung, **Öffnen** springt zum Bogen, das ✕ löst die Verknüpfung.
 
@@ -153,6 +159,7 @@ Legen Sie das Projekt selbst nicht in iCloud Drive, Dropbox oder einen ähnliche
 ## Austausch mit anderen Programmen
 
 - **Importieren:** Word (.docx), Markdown und Text. Kapitel und Szenen erkennt Atramentum an den Überschriften „Überschrift 1“ und „Überschrift 2“.
+- **Von Scrivener umziehen:** Ablage › Importieren, dann den Projektordner „….scriv“ wählen, auf allen Geräten. Ein gezipptes Projekt oder eine Scrivener-Sicherung (.zip) geht auch. Kapitel, Szenen, Synopsen, Figuren und Orte kommen mit. Unterordner im Figurenordner werden Gruppen. Unter Android fragt Atramentum zuerst, ob Sie einen Scrivener-Ordner oder eine Datei wählen. Liegt das Projekt dort in Google Drive oder Dropbox, nehmen Sie das ZIP.
 - **Exportieren** ⇧⌘E: PDF als Normseite, Leseexemplar oder in eigener Gestaltung, Word, E-Book (EPUB, mit Autor und optionalem Titelbild), Markdown oder Text. Der Umfang ist wählbar: ganzes Manuskript, ein Kapitel oder eine Szene. Vor dem PDF sehen Sie eine Vorschau.
 - **Ausgabe gestalten …** (Ablage): Titelseite mit Untertitel und Autor, Widmung und Impressum auf eigenen Seiten, das Zeichen zwischen zwei Szenen (etwa „* * *“ oder „~“) und ob jedes Kapitel auf einer neuen Seite beginnt. Das gilt für PDF, Word und E-Book. Seitenformat (A4, A5, Taschenbuch, US Letter), Schrift, Schriftgröße, Zeilenabstand und Rand gelten für Word und die PDF-Vorlage **Eigene Gestaltung**.
 
