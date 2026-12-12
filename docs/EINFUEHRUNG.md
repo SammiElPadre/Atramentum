@@ -198,6 +198,18 @@ Alle Geräte müssen denselben Ordner beim selben Cloud-Anbieter nutzen. Ein Mac
 
 Wurde dieselbe Szene auf zwei Geräten gleichzeitig geändert, gilt der neuere Stand auf allen Geräten. Der andere geht nicht verloren: Er liegt bei der Szene unter **Fassungen** („Abgleich: …“).
 
+### Abgleich über WLAN (ohne Cloud)
+
+Ihre eigenen Geräte können ein Projekt auch direkt im eigenen WLAN abgleichen – ohne Cloud-Dienst, ohne Konto und ohne Server. Die Änderungen gehen verschlüsselt von Gerät zu Gerät und verlassen Ihr Netz nicht. Dafür muss Atramentum auf beiden Geräten geöffnet sein; ist das andere Gerät aus, wartet der Abgleich, bis beide wieder zusammen im WLAN sind.
+
+1. **Geräte koppeln** (einmal): Auf dem einen Gerät **Ablage › Geräte im WLAN … › Code anzeigen**, auf dem anderen **Ablage › Geräte im WLAN … › Code eingeben** und den zehnstelligen Code abtippen. Danach zeigen beide Geräte einen kurzen Sicherheitscode; er muss übereinstimmen. Findet das zweite Gerät das erste nicht (manche Netze lassen die Gerätesuche nicht durch), geben Sie zusätzlich die Adresse ein, die das erste Gerät unter dem Code anzeigt.
+2. **Projekt freigeben:** Auf dem Gerät mit dem Projekt **Ablage › Abgleich einrichten … › Über WLAN**.
+3. **Projekt holen:** Auf dem anderen Gerät **Ablage › Projekt über WLAN holen …**.
+
+Danach gleichen die Geräte ab, solange beide Atramentum geöffnet haben: Neues kommt innerhalb weniger Sekunden an. Unter **Geräte im WLAN …** sehen Sie, wann zuletzt abgeglichen wurde, und können ein Gerät wieder entfernen. Ein Projekt wird entweder über WLAN oder über einen Sync-Ordner abgeglichen; unter **Abgleich einrichten …** können Sie jederzeit wechseln, dabei kommen alle bisherigen Änderungen mit.
+
+Beim ersten Mal fragt das System, ob Atramentum Geräte im lokalen Netzwerk finden darf (iPhone, iPad, Mac) bzw. ob es Verbindungen annehmen darf (Firewall unter Windows und Linux). Erlauben Sie das für private Netzwerke.
+
 ## Updates
 
 Unter **Hilfe › Nach Updates suchen …** (auf dem Mac im Menü **Atramentum**) prüft Atramentum, ob es eine neuere Version gibt. Ein Klick lädt sie, prüft sie und installiert sie. Danach startet Atramentum neu. Vorher speichert es alles; Ihre Projekte bleiben unberührt.
