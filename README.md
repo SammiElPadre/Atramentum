@@ -13,7 +13,7 @@ Atramentum ist für lange Texte gebaut. Ihr Buch besteht aus Kapiteln und Szenen
 - **Austausch:** Import aus Word, Markdown und Text, Export als Word, PDF (Normseite oder Leseexemplar), Markdown und Text.
 - **Hell oder dunkel, in sechs Sprachen:** Deutsch, Englisch, Französisch, Spanisch, Portugiesisch, Italienisch.
 - **Updates per Klick** direkt in der App.
-- **Auf allen Geräten:** Mac, Windows, Linux und Android; iPhone und iPad folgen über den App Store. Abgleich zwischen Geräten über einen Ordner Ihres Cloud-Dienstes (iCloud Drive, Dropbox, OneDrive …), ohne Konto bei uns.
+- **Auf allen Geräten:** Mac, Windows, Linux, Android, iPhone und iPad. Abgleich zwischen Ihren Geräten direkt über das WLAN, ganz ohne Cloud und Ende-zu-Ende verschlüsselt, oder über einen Ordner Ihres Cloud-Dienstes (iCloud Drive, Dropbox, OneDrive …). Ohne Konto bei uns.
 
 ## So sieht Atramentum aus
 
