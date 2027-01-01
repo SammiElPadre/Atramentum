@@ -1,33 +1,33 @@
 {
-  "version": "0.2.5",
-  "datum": "2026-12-12",
-  "hinweise": "Neu: Abgleich über WLAN, ganz ohne Cloud. Koppel deine eigenen Geräte einmal mit einem zehnstelligen Code; danach gleichen Mac, Windows, Linux, iPhone, iPad und Android deine Projekte automatisch ab, sobald sie im selben Netz sind – Ende-zu-Ende verschlüsselt. Unter „Abgleich einrichten …“ wählst du zwischen WLAN und Sync-Ordner, mit „Projekt über WLAN holen …“ öffnest du ein Projekt eines gekoppelten Geräts.",
+  "version": "0.2.6",
+  "datum": "2027-01-01",
+  "hinweise": "Behoben: Auf iPhone, iPad und Android fandest du ältere Projekte nicht mehr, sobald sie aus „Zuletzt geöffnet“ gefallen waren. Der Startbildschirm zeigt jetzt zusätzlich „Alle Projekte auf diesem Gerät“; ein Tipp öffnet das Projekt. Deine Projekte waren nie verloren. Außerdem behoben: Nach einem Absturz oder leerem Akku konnte der WLAN-Abgleich dauerhaft gestört sein. Die App repariert das jetzt selbst; koppel deine Geräte danach einmal neu.",
   "dateien": {
     "mac": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.5/Atramentum-0.2.5.dmg",
-      "sha256": "89ca26993cf15d43142ee7d39fc7932e4f839fdd38aae874b631f76b3baf0f71",
-      "groesse": 21321527
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.6/Atramentum-0.2.6.dmg",
+      "sha256": "6b09fb78c665c7094c85c37231f371750d11305bb00dbbc8a8c6eafc8e1b1382",
+      "groesse": 21348329
     },
     "windows": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.5/Atramentum_0.2.5_x64-setup.exe",
-      "sha256": "f98d373b44fa27bf59abf6df446ae040a705541f254cf35ba0f0baccb224b2f7",
-      "groesse": 5849427
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.6/Atramentum_0.2.6_x64-setup.exe",
+      "sha256": "c4bc3c38c5fdbb1fc097d25acb29c9f3eb9b40c0b6a2fa66d9af22ae9ce58d9e",
+      "groesse": 5861609
     },
     "linux-deb": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.5/Atramentum_0.2.5_amd64.deb",
-      "sha256": "76c0ce1d949db217fc5f873c951ae4bbc36befc364e3ef2a5eaa1f93caa6e99c",
-      "groesse": 8460034
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.6/Atramentum_0.2.6_amd64.deb",
+      "sha256": "c498919f106e7ee8324dbeed65ab63a65e3138385b212f9fcb4d725596868697",
+      "groesse": 8469758
     },
     "linux-appimage": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.5/Atramentum_0.2.5_amd64.AppImage",
-      "sha256": "5ff983125fd4d8cb348bcd29bfa75cf2960646b895053e0d803afcce6008d409",
-      "groesse": 86317560
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.6/Atramentum_0.2.6_amd64.AppImage",
+      "sha256": "e053496e5acb64f0e3f60a9321142668527e759a1116e676916e67d163d85bbe",
+      "groesse": 86321656
     },
     "android": {
-      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.5/Atramentum_0.2.5_android.apk",
-      "sha256": "921dade053d281074324e5b92602e2b184a1ed0e58a3666ed80fc3f58615d29f",
-      "groesse": 93050923
+      "url": "https://github.com/SammiElPadre/Atramentum/releases/download/v0.2.6/Atramentum_0.2.6_android.apk",
+      "sha256": "bb2b1dcdef125eb29e855eed6c8faf739484ff80592139683e4fe54c76153faa",
+      "groesse": 93219903
     }
   },
-  "downloads_frueher": 443
+  "downloads_frueher": 472
 }
